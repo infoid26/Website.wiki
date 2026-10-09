@@ -431,9 +431,12 @@ Apasă:
 
 **Create pull request**
 
-Gata.
+- modificările tale au fost trimise pentru review;
+- este necesar sa asignezi un grup de useri sau un user pentru a fi notificat ca PR-ul asteapta feedback/approve
 
-Modificările tale au fost trimise pentru review.
+<img width="376" height="269" alt="reviewers" src="https://github.com/user-attachments/assets/2b7bf9f1-fed7-40f8-94ef-f214d36444f2" />
+
+
 
 ---
 
