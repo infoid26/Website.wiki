@@ -1,5 +1,7 @@
 # INFO ID 2026 — Complete learning issue roadmap
 
+
+
 Verified on 2026-10-13 against the supplied exemplu_cofetarie_19_oct archive and [Website main](https://github.com/infoid26/Website).
 
 ## Agreed content mapping
@@ -25,9 +27,9 @@ The user confirmed the subject/concept/numeric/domain/semester mapping. The bool
 
 1. Read the source linked in each issue before changing our site. Dependencies refer to roadmap IDs.
 2. Use HTML first, then CSS, small browser scripts, Node/EJS, SCSS, JSON/images, PostgreSQL and catalog scripts. Open only issues whose prerequisites are available; do not assign later database tasks to someone who has not practiced the earlier stages.
-3. Preserve existing variable/function names. A move into resurse or EJS is not a reason to rename existing FAQ code. New names should be agreed in the implementing issue.
-4. Keep the FAQ in its existing single location. The teacher has FAQ questions on the homepage only; our existing dedicated FAQ is the intentional placement adaptation. Reuse that page to learn details/summary, counters and open-state styles.
-5. Reuse existing completed work. Do not recreate base metadata, the existing menu, community links, .gitignore, node_modules exclusion or FAQ. Items below extend specific missing mechanisms. A CSS feature and its later SCSS conversion are separate learning steps of the same component, not two components.
+3. Preserve existing variable/function names. Moving content into the homepage, resurse or EJS is not a reason to rename reused code. New names should be agreed in the implementing issue.
+4. Match the teacher's structure: FAQ questions belong on the homepage inside index-intrebari. Move reusable existing FAQ content there, remove the dedicated page and its search/category/sidebar features, and learn the teacher's details/summary, counters and open-state styles in that section.
+5. Reuse existing completed work. Reuse base metadata, community links, .gitignore and node_modules exclusion. Reuse menu and FAQ content while reshaping their structure to match the teacher. Items below extend specific missing mechanisms. A CSS feature and its later SCSS conversion are separate learning steps of the same component, not two components.
 6. A website task is done when its behavior works and the author can explain it. A study exercise is done in a practice copy and produces a short explanation, without adding a feature to the class site. Include the manual checks and the files touched in the PR.
 7. Every student should perform the source exercise on a personal copy of the teacher's project. Assigning one issue to one student does not teach the other students that feature. During review, ask the author to explain a line and make a small related change.
 8. The drills are practice suggestions based on the supplied source. They are not confirmed exam questions and do not establish the full examination syllabus.
@@ -39,19 +41,19 @@ The user confirmed the subject/concept/numeric/domain/semester mapping. The bool
 | [#1 Base HTML](https://github.com/infoid26/Website/issues/1) | Open; base skeleton exists on main. Use the relevant new section tasks as scoped follow-up work rather than recreating the skeleton. |
 | [#2 README](https://github.com/infoid26/Website/issues/2) | Open; use it for local-run and contributor documentation as the server evolves. |
 | [#5 .gitignore](https://github.com/infoid26/Website/issues/5), [#6 node_modules](https://github.com/infoid26/Website/issues/6) | Open, but the file and node_modules exclusion already exist on main. Verify acceptance and resolve those existing issues instead of creating duplicates. |
-| [#7 FAQ](https://github.com/infoid26/Website/issues/7), [#10 icon links](https://github.com/infoid26/Website/issues/10), [#11 metadata](https://github.com/infoid26/Website/issues/11), [#12 favicon](https://github.com/infoid26/Website/issues/12) | Closed; reuse the implementations. Issue 014 extends the favicon family rather than regenerating the same basic favicon. |
+| [#7 FAQ](https://github.com/infoid26/Website/issues/7), [#10 icon links](https://github.com/infoid26/Website/issues/10), [#11 metadata](https://github.com/infoid26/Website/issues/11), [#12 favicon](https://github.com/infoid26/Website/issues/12) | Closed; reuse the relevant content and mechanisms, but relocate the FAQ through issue 008. Issue 015 extends the favicon family rather than regenerating the same basic favicon. |
 | [#16 CI](https://github.com/infoid26/Website/issues/16) | Open; this is existing team tooling, not a mechanism demonstrated in the supplied teacher project. It is not duplicated in this roadmap. |
-| [#27 FAQ question 71](https://github.com/infoid26/Website/issues/27) | Open; remains a separate existing content correction. |
+| [#27 FAQ question 71](https://github.com/infoid26/Website/issues/27) | Open; apply this content correction to the question after moving it to the homepage. |
 | [PR #8](https://github.com/infoid26/Website/pull/8), [PR #18](https://github.com/infoid26/Website/pull/18), [PR #21](https://github.com/infoid26/Website/pull/21), [PR #26](https://github.com/infoid26/Website/pull/26) | Open at inspection. Compare their changes before assigning overlapping work; unmerged proposals are not counted as main-branch implementations. |
 
 ## Stages and issue index
 
 | Stage | Roadmap issues | Count |
 |---|---|---|
-| HTML | 001–014 | 14 |
-| CSS | 015–036 | 22 |
-| Browser JavaScript | 037–040 | 4 |
-| Node and EJS | 041–049 | 9 |
+| HTML | 001–015 | 15 |
+| CSS | 016–037 | 22 |
+| Browser JavaScript | 038–041 | 4 |
+| Node and EJS | 042–049 | 8 |
 | SCSS and Bootstrap | 050–055 | 6 |
 | Errors | 056–058 | 3 |
 | Gallery JSON and images | 059–061 | 3 |
@@ -68,55 +70,55 @@ The user confirmed the subject/concept/numeric/domain/semester mapping. The bool
 - [005. Add a subject overview with nested sections and lists](#issue-005)
 - [006. Represent the class schedule as an HTML table](#issue-006)
 - [007. Add dated class announcements with time elements](#issue-007)
-- [008. Add presentation figures and a static gallery](#issue-008)
-- [009. Use picture and source for responsive presentation images](#issue-009)
-- [010. Add the local video example with alternate formats](#issue-010)
-- [011. Add bilingual timed video captions](#issue-011)
-- [012. Switch embedded study videos through a named iframe](#issue-012)
-- [013. Extend footer links with address and downloadable content](#issue-013)
-- [014. Complete the favicon family and web manifest](#issue-014)
+- [008. Move the existing FAQ into the homepage, matching the teacher's structure](#issue-008)
+- [009. Add presentation figures and a static gallery](#issue-009)
+- [010. Use picture and source for responsive presentation images](#issue-010)
+- [011. Add the local video example with alternate formats](#issue-011)
+- [012. Add bilingual timed video captions](#issue-012)
+- [013. Switch embedded study videos through a named iframe](#issue-013)
+- [014. Extend footer links with address and downloadable content](#issue-014)
+- [015. Complete the favicon family and web manifest](#issue-015)
 
 ### CSS
 
-- [015. Separate shared, page-specific and responsive CSS](#issue-015)
-- [016. Introduce theme variables, root units and the box model](#issue-016)
-- [017. Load external fonts and icon styles](#issue-017)
-- [018. Layer a fixed background image and a gradient](#issue-018)
-- [019. Build the desktop homepage grid with named areas](#issue-019)
-- [020. Adapt the homepage grid at the medium breakpoint](#issue-020)
-- [021. Adapt the layout at the small breakpoint](#issue-021)
-- [022. Style sections with border images, rounded corners and shadows](#issue-022)
-- [023. Style announcement dates with attribute and sibling selectors](#issue-023)
-- [024. Reproduce the floated presentation and gradient masks](#issue-024)
-- [025. Build the decorative separator with multiple repeating images](#issue-025)
-- [026. Adapt the existing desktop menu to the teacher's sizing variables](#issue-026)
-- [027. Animate submenu opening with keyframes](#issue-027)
-- [028. Switch menu labels to icons at medium widths](#issue-028)
-- [029. Add the CSS-only hamburger menu for small screens](#issue-029)
-- [030. Add the fixed back-to-top control and CSS triangle](#issue-030)
-- [031. Style the named iframe tabs using flex and gradients](#issue-031)
-- [032. Style the static gallery with grid and CSS counters](#issue-032)
-- [033. Add the teacher's CSS counter and open-state indicator to the existing FAQ](#issue-033)
-- [034. Style the schedule and generate row codes with counters](#issue-034)
-- [035. Build the decorated video composition with positioning and transforms](#issue-035)
-- [036. Style video captions with cue selectors](#issue-036)
+- [016. Separate shared, page-specific and responsive CSS](#issue-016)
+- [017. Introduce theme variables, root units and the box model](#issue-017)
+- [018. Load external fonts and icon styles](#issue-018)
+- [019. Layer a fixed background image and a gradient](#issue-019)
+- [020. Build the desktop homepage grid with named areas](#issue-020)
+- [021. Adapt the homepage grid at the medium breakpoint](#issue-021)
+- [022. Adapt the layout at the small breakpoint](#issue-022)
+- [023. Style sections with border images, rounded corners and shadows](#issue-023)
+- [024. Style announcement dates with attribute and sibling selectors](#issue-024)
+- [025. Reproduce the floated presentation and gradient masks](#issue-025)
+- [026. Build the decorative separator with multiple repeating images](#issue-026)
+- [027. Adapt the existing desktop menu to the teacher's sizing variables](#issue-027)
+- [028. Animate submenu opening with keyframes](#issue-028)
+- [029. Switch menu labels to icons at medium widths](#issue-029)
+- [030. Add the CSS-only hamburger menu for small screens](#issue-030)
+- [031. Add the fixed back-to-top control and CSS triangle](#issue-031)
+- [032. Style the named iframe tabs using flex and gradients](#issue-032)
+- [033. Style the static gallery with grid and CSS counters](#issue-033)
+- [034. Style the homepage FAQ with the teacher's counters and open-state indicator](#issue-034)
+- [035. Style the schedule and generate row codes with counters](#issue-035)
+- [036. Build the decorated video composition with positioning and transforms](#issue-036)
+- [037. Style video captions with cue selectors](#issue-037)
 
 ### Browser JavaScript
 
-- [037. Switch light and dark themes through a button event](#issue-037)
-- [038. Persist and restore the theme with localStorage](#issue-038)
-- [039. Implement the teacher's cookie helper functions](#issue-039)
-- [040. Add the school-project banner and remember acceptance](#issue-040)
+- [038. Switch light and dark themes through a button event](#issue-038)
+- [039. Persist and restore the theme with localStorage](#issue-039)
+- [040. Implement the teacher's cookie helper functions](#issue-040)
+- [041. Add the school-project banner and remember acceptance](#issue-041)
 
 ### Node and EJS
 
-- [041. Create the Node package and understand dependency installation](#issue-041)
-- [042. Run an Express server and serve existing static resources](#issue-042)
-- [043. Use server paths, global configuration and startup folders](#issue-043)
-- [044. Render the homepage with EJS instead of serving its HTML file](#issue-044)
-- [045. Extract the shared head fragment](#issue-045)
-- [046. Extract shared navigation, header and footer fragments](#issue-046)
-- [047. Migrate the existing FAQ to EJS and shared fragments](#issue-047)
+- [042. Create the Node package and understand dependency installation](#issue-042)
+- [043. Run an Express server and serve existing static resources](#issue-043)
+- [044. Use server paths, global configuration and startup folders](#issue-044)
+- [045. Render the homepage with EJS instead of serving its HTML file](#issue-045)
+- [046. Extract the shared head fragment](#issue-046)
+- [047. Extract shared navigation, header and footer fragments](#issue-047)
 - [048. Pass locals to a simple secondary page](#issue-048)
 - [049. Add homepage aliases and the generic EJS page route](#issue-049)
 
@@ -217,12 +219,12 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 **Steps**
 
 1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
-2. Wrap the existing main logo in a homepage anchor on both current pages. This is the user's explicit addition; the teacher's header does not implement a clickable logo.
+2. Wrap the existing main logo in a homepage anchor in the site header. This is the user's explicit addition; the teacher's header does not implement a clickable logo.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
 **Acceptance criteria**
 
-- [ ] Clicking the logo from FAQ opens the homepage. After EJS migration, the shared header owns this link.
+- [ ] The logo links to the homepage; once secondary pages exist, clicking it there returns to the homepage. After EJS migration, the shared header owns this link.
 - [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
 
 **Practice modification in the teacher's project:** Explain the difference between href, src and alt; change the destination and restore it.
@@ -356,7 +358,33 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 <a id="issue-008"></a>
 
-### 008. Add presentation figures and a static gallery
+### 008. Move the existing FAQ into the homepage, matching the teacher's structure
+
+**Type:** Website task. **Stage:** HTML.
+
+**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
+
+**Prerequisites:** [003](#issue-003).
+
+**Steps**
+
+1. Read the teacher's index-intrebari section: details/summary questions are part of the homepage, not a separate page.
+2. Move reusable question/answer content from our current faq.html into one homepage section with id index-intrebari and an h2. Retain native details/summary behavior and the agreed class content. Remove the dedicated FAQ destination, search panel, category controls, sidebar and faq.js inclusion from the target site; those features are not implemented in the teacher's FAQ. Preserve reusable names and do not rename functions as part of this task.
+3. Update FAQ navigation to the homepage section anchor. Remove the obsolete standalone FAQ file from the target site once its content has been transferred; Git history preserves the previous implementation.
+
+**Acceptance criteria**
+
+- [ ] FAQ questions appear exactly once, on the homepage, and open/close using native details/summary. The FAQ navigation targets #index-intrebari from the homepage and the corresponding homepage anchor from other pages once they exist.
+- [ ] No dedicated FAQ page, FAQ search script, category filter, sidebar or duplicated answers remain in the target structure. Subsequent EJS conversion keeps the FAQ in views/pagini/index.ejs.
+- [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
+
+**Practice modification in the teacher's project:** Add one details/summary pair inside index-intrebari and change its answer; explain why no separate page or JavaScript handler is required.
+
+---
+
+<a id="issue-009"></a>
+
+### 009. Add presentation figures and a static gallery
 
 **Type:** Website task. **Stage:** HTML.
 
@@ -379,15 +407,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-009"></a>
+<a id="issue-010"></a>
 
-### 009. Use picture and source for responsive presentation images
+### 010. Use picture and source for responsive presentation images
 
 **Type:** Website task. **Stage:** HTML.
 
 **Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
 
-**Prerequisites:** [008](#issue-008).
+**Prerequisites:** [009](#issue-009).
 
 **Steps**
 
@@ -404,9 +432,9 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-010"></a>
+<a id="issue-011"></a>
 
-### 010. Add the local video example with alternate formats
+### 011. Add the local video example with alternate formats
 
 **Type:** Website task. **Stage:** HTML.
 
@@ -429,15 +457,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-011"></a>
+<a id="issue-012"></a>
 
-### 011. Add bilingual timed video captions
+### 012. Add bilingual timed video captions
 
 **Type:** Website task. **Stage:** HTML.
 
 **Teacher reference:** [resurse/video/tracks/captions-ciocolata.vtt](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/video/tracks/captions-ciocolata.vtt>); [resurse/video/tracks/captions-ciocolata-en.vtt](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/video/tracks/captions-ciocolata-en.vtt>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
 
-**Prerequisites:** [010](#issue-010).
+**Prerequisites:** [011](#issue-011).
 
 **Steps**
 
@@ -454,9 +482,9 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-012"></a>
+<a id="issue-013"></a>
 
-### 012. Switch embedded study videos through a named iframe
+### 013. Switch embedded study videos through a named iframe
 
 **Type:** Website task. **Stage:** HTML.
 
@@ -479,9 +507,9 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-013"></a>
+<a id="issue-014"></a>
 
-### 013. Extend footer links with address and downloadable content
+### 014. Extend footer links with address and downloadable content
 
 **Type:** Website task. **Stage:** HTML.
 
@@ -504,9 +532,9 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-014"></a>
+<a id="issue-015"></a>
 
-### 014. Complete the favicon family and web manifest
+### 015. Complete the favicon family and web manifest
 
 **Type:** Website task. **Stage:** HTML.
 
@@ -529,9 +557,9 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-015"></a>
+<a id="issue-016"></a>
 
-### 015. Separate shared, page-specific and responsive CSS
+### 016. Separate shared, page-specific and responsive CSS
 
 **Type:** Website task. **Stage:** CSS.
 
@@ -542,27 +570,27 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 **Steps**
 
 1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
-2. Keep existing rules and names while separating navigation, schedule, FAQ, gallery and video styles. Use CSS imports and linked responsive files as in the teacher's project; record load order before moving rules.
+2. Separate navigation, schedule, homepage FAQ, gallery and video styles following the teacher's stylesheet responsibilities. Preserve existing names where they are reused. Use CSS imports and linked responsive files as in the teacher's project; record load order before moving rules.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
 **Acceptance criteria**
 
-- [ ] Homepage and FAQ still render correctly. No stylesheet is renamed solely to match the teacher; the folder roles and CSS cascade are understood.
+- [ ] The homepage, including its FAQ section, renders correctly. No stylesheet is renamed solely to match the teacher; the folder roles and CSS cascade are understood.
 - [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
 
 **Practice modification in the teacher's project:** Disable one import and identify the affected component; explain why later rules can override earlier ones.
 
 ---
 
-<a id="issue-016"></a>
+<a id="issue-017"></a>
 
-### 016. Introduce theme variables, root units and the box model
+### 017. Introduce theme variables, root units and the box model
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
 
-**Prerequisites:** [015](#issue-015).
+**Prerequisites:** [016](#issue-016).
 
 **Steps**
 
@@ -579,15 +607,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-017"></a>
+<a id="issue-018"></a>
 
-### 017. Load external fonts and icon styles
+### 018. Load external fonts and icon styles
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [views/fragmente/head.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/head.ejs>); [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
 
-**Prerequisites:** [016](#issue-016).
+**Prerequisites:** [017](#issue-017).
 
 **Steps**
 
@@ -604,15 +632,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-018"></a>
+<a id="issue-019"></a>
 
-### 018. Layer a fixed background image and a gradient
+### 019. Layer a fixed background image and a gradient
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
 
-**Prerequisites:** [016](#issue-016).
+**Prerequisites:** [017](#issue-017).
 
 **Steps**
 
@@ -629,20 +657,20 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-019"></a>
+<a id="issue-020"></a>
 
-### 019. Build the desktop homepage grid with named areas
+### 020. Build the desktop homepage grid with named areas
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>); [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>).
 
-**Prerequisites:** [004](#issue-004), [005](#issue-005), [006](#issue-006), [007](#issue-007), [008](#issue-008), [016](#issue-016).
+**Prerequisites:** [008](#issue-008), [004](#issue-004), [005](#issue-005), [006](#issue-006), [007](#issue-007), [009](#issue-009), [017](#issue-017).
 
 **Steps**
 
 1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
-2. Use three columns, grid-template-areas, grid-area and gaps for our homepage sections. Substitute the existing FAQ page link for the teacher's homepage FAQ area; do not duplicate questions. Account for the fourth figure's automatic placement.
+2. Use three columns, grid-template-areas, grid-area and gaps for our homepage sections. Place the actual FAQ section in the index-intrebari named area, as in the teacher's homepage; do not substitute a link to a separate page. Account for the fourth figure's automatic placement.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
 **Acceptance criteria**
@@ -654,15 +682,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-020"></a>
+<a id="issue-021"></a>
 
-### 020. Adapt the homepage grid at the medium breakpoint
+### 021. Adapt the homepage grid at the medium breakpoint
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/general1000.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general1000.css>); [views/fragmente/head.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/head.ejs>).
 
-**Prerequisites:** [019](#issue-019).
+**Prerequisites:** [020](#issue-020).
 
 **Steps**
 
@@ -679,15 +707,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-021"></a>
+<a id="issue-022"></a>
 
-### 021. Adapt the layout at the small breakpoint
+### 022. Adapt the layout at the small breakpoint
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/general700.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general700.css>); [resurse/css/galerie-statica-500.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/galerie-statica-500.css>).
 
-**Prerequisites:** [020](#issue-020).
+**Prerequisites:** [021](#issue-021).
 
 **Steps**
 
@@ -697,22 +725,22 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Acceptance criteria**
 
-- [ ] Check widths above and below 1000px, 700px and 500px, including the teacher's minimum width. Existing FAQ-specific responsiveness remains usable.
+- [ ] Check widths above and below 1000px, 700px and 500px, including the teacher's minimum width. The homepage FAQ participates in the same responsive page flow as the teacher's FAQ.
 - [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
 
 **Practice modification in the teacher's project:** Change one breakpoint and predict which styles now apply.
 
 ---
 
-<a id="issue-022"></a>
+<a id="issue-023"></a>
 
-### 022. Style sections with border images, rounded corners and shadows
+### 023. Style sections with border images, rounded corners and shadows
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
 
-**Prerequisites:** [019](#issue-019).
+**Prerequisites:** [020](#issue-020).
 
 **Steps**
 
@@ -729,15 +757,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-023"></a>
+<a id="issue-024"></a>
 
-### 023. Style announcement dates with attribute and sibling selectors
+### 024. Style announcement dates with attribute and sibling selectors
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
 
-**Prerequisites:** [007](#issue-007), [016](#issue-016).
+**Prerequisites:** [007](#issue-007), [017](#issue-017).
 
 **Steps**
 
@@ -754,15 +782,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-024"></a>
+<a id="issue-025"></a>
 
-### 024. Reproduce the floated presentation and gradient masks
+### 025. Reproduce the floated presentation and gradient masks
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
 
-**Prerequisites:** [009](#issue-009), [018](#issue-018).
+**Prerequisites:** [010](#issue-010), [019](#issue-019).
 
 **Steps**
 
@@ -779,15 +807,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-025"></a>
+<a id="issue-026"></a>
 
-### 025. Build the decorative separator with multiple repeating images
+### 026. Build the decorative separator with multiple repeating images
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
 
-**Prerequisites:** [024](#issue-024).
+**Prerequisites:** [025](#issue-025).
 
 **Steps**
 
@@ -804,40 +832,40 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-026"></a>
+<a id="issue-027"></a>
 
-### 026. Adapt the existing desktop menu to the teacher's sizing variables
+### 027. Adapt the existing desktop menu to the teacher's sizing variables
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/nav.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/nav.css>); [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>).
 
-**Prerequisites:** [015](#issue-015), [016](#issue-016).
+**Prerequisites:** [016](#issue-016), [017](#issue-017).
 
 **Steps**
 
 1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
-2. Reuse our working nested navigation. Introduce the teacher's width/height variables, line-height, list reset and flex arrangement without creating a second menu or losing working destinations.
+2. Reshape our existing navigation to follow the teacher's arrangement: navigation before the header, a homepage submenu with section anchors including FAQ, a secondary-page menu, and a catalog menu. Use the teacher's width/height variables, line-height, list reset and flex arrangement. Community URLs remain footer content; no separate FAQ menu destination remains.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
 **Acceptance criteria**
 
-- [ ] Existing entries and submenus still work; shared variables control menu sizing. Preserve our existing keyboard focus behavior.
+- [ ] Menu groups follow the teacher's page/section organization, the homepage FAQ link targets its section, and shared variables control sizing.
 - [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
 
 **Practice modification in the teacher's project:** Change the button height and explain why line-height also matters.
 
 ---
 
-<a id="issue-027"></a>
+<a id="issue-028"></a>
 
-### 027. Animate submenu opening with keyframes
+### 028. Animate submenu opening with keyframes
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/nav.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/nav.css>).
 
-**Prerequisites:** [026](#issue-026).
+**Prerequisites:** [027](#issue-027).
 
 **Steps**
 
@@ -854,15 +882,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-028"></a>
+<a id="issue-029"></a>
 
-### 028. Switch menu labels to icons at medium widths
+### 029. Switch menu labels to icons at medium widths
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/nav1000.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/nav1000.css>); [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>).
 
-**Prerequisites:** [017](#issue-017), [026](#issue-026).
+**Prerequisites:** [018](#issue-018), [027](#issue-027).
 
 **Steps**
 
@@ -879,15 +907,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-029"></a>
+<a id="issue-030"></a>
 
-### 029. Add the CSS-only hamburger menu for small screens
+### 030. Add the CSS-only hamburger menu for small screens
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/nav700.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/nav700.css>); [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>).
 
-**Prerequisites:** [027](#issue-027), [028](#issue-028).
+**Prerequisites:** [028](#issue-028), [029](#issue-029).
 
 **Steps**
 
@@ -904,15 +932,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-030"></a>
+<a id="issue-031"></a>
 
-### 030. Add the fixed back-to-top control and CSS triangle
+### 031. Add the fixed back-to-top control and CSS triangle
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>); [views/fragmente/footer.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/footer.ejs>).
 
-**Prerequisites:** [013](#issue-013), [016](#issue-016).
+**Prerequisites:** [014](#issue-014), [017](#issue-017).
 
 **Steps**
 
@@ -929,15 +957,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-031"></a>
+<a id="issue-032"></a>
 
-### 031. Style the named iframe tabs using flex and gradients
+### 032. Style the named iframe tabs using flex and gradients
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
 
-**Prerequisites:** [012](#issue-012), [016](#issue-016).
+**Prerequisites:** [013](#issue-013), [017](#issue-017).
 
 **Steps**
 
@@ -954,15 +982,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-032"></a>
+<a id="issue-033"></a>
 
-### 032. Style the static gallery with grid and CSS counters
+### 033. Style the static gallery with grid and CSS counters
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/galerie-statica.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/galerie-statica.css>); [resurse/css/galerie-statica-500.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/galerie-statica-500.css>).
 
-**Prerequisites:** [008](#issue-008), [021](#issue-021).
+**Prerequisites:** [009](#issue-009), [022](#issue-022).
 
 **Steps**
 
@@ -979,40 +1007,40 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-033"></a>
+<a id="issue-034"></a>
 
-### 033. Add the teacher's CSS counter and open-state indicator to the existing FAQ
+### 034. Style the homepage FAQ with the teacher's counters and open-state indicator
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/faq.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/faq.css>).
 
-**Prerequisites:** [015](#issue-015), [016](#issue-016).
+**Prerequisites:** [008](#issue-008), [016](#issue-016), [017](#issue-017).
 
 **Steps**
 
 1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
-2. Reuse our existing details/summary page. Add or demonstrate generated numbering, the teacher's rotated image marker, details[open], custom summary marker and answer border; preserve the existing search.
+2. Style the migrated homepage details/summary section with generated numbering, the teacher's rotated image marker, details[open], custom summary marker and answer border. Scope the rules to the homepage FAQ section.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
 **Acceptance criteria**
 
-- [ ] Only one FAQ location exists. Existing search still works and opening a question changes its indicator. Do not hardcode the same numbering twice.
+- [ ] FAQ questions exist only on the homepage. Opening a question changes its indicator and generated numbering is not duplicated by hardcoded numbers. No FAQ search, category filtering or dedicated-page layout remains.
 - [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
 
 **Practice modification in the teacher's project:** Change counter placement and explain why hidden questions may affect numbering.
 
 ---
 
-<a id="issue-034"></a>
+<a id="issue-035"></a>
 
-### 034. Style the schedule and generate row codes with counters
+### 035. Style the schedule and generate row codes with counters
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/orar.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/orar.css>).
 
-**Prerequisites:** [006](#issue-006), [016](#issue-016).
+**Prerequisites:** [006](#issue-006), [017](#issue-017).
 
 **Steps**
 
@@ -1029,15 +1057,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-035"></a>
+<a id="issue-036"></a>
 
-### 035. Build the decorated video composition with positioning and transforms
+### 036. Build the decorated video composition with positioning and transforms
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/video.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/video.css>).
 
-**Prerequisites:** [010](#issue-010), [021](#issue-021).
+**Prerequisites:** [011](#issue-011), [022](#issue-022).
 
 **Steps**
 
@@ -1054,15 +1082,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-036"></a>
+<a id="issue-037"></a>
 
-### 036. Style video captions with cue selectors
+### 037. Style video captions with cue selectors
 
 **Type:** Website task. **Stage:** CSS.
 
 **Teacher reference:** [resurse/css/video.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/video.css>).
 
-**Prerequisites:** [011](#issue-011), [035](#issue-035).
+**Prerequisites:** [012](#issue-012), [036](#issue-036).
 
 **Steps**
 
@@ -1079,15 +1107,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-037"></a>
+<a id="issue-038"></a>
 
-### 037. Switch light and dark themes through a button event
+### 038. Switch light and dark themes through a button event
 
 **Type:** Website task. **Stage:** Browser JavaScript.
 
 **Teacher reference:** [resurse/js/schimba_tema.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/schimba_tema.js>); [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>); [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>).
 
-**Prerequisites:** [016](#issue-016).
+**Prerequisites:** [017](#issue-017).
 
 **Steps**
 
@@ -1097,22 +1125,22 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Acceptance criteria**
 
-- [ ] The button toggles both color and background variables. One listener owns the button; it does not interfere with our FAQ script.
+- [ ] The button toggles both color and background variables. One listener owns the button; it coexists with the teacher's other page scripts.
 - [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
 
 **Practice modification in the teacher's project:** Explain browser versus server JavaScript; change one dark-theme variable.
 
 ---
 
-<a id="issue-038"></a>
+<a id="issue-039"></a>
 
-### 038. Persist and restore the theme with localStorage
+### 039. Persist and restore the theme with localStorage
 
 **Type:** Website task. **Stage:** Browser JavaScript.
 
 **Teacher reference:** [resurse/js/tema.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/tema.js>); [resurse/js/schimba_tema.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/schimba_tema.js>); [resurse/lectiile_urmatoare/js/tema.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/js/tema.js>).
 
-**Prerequisites:** [037](#issue-037).
+**Prerequisites:** [038](#issue-038).
 
 **Steps**
 
@@ -1129,15 +1157,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-039"></a>
+<a id="issue-040"></a>
 
-### 039. Implement the teacher's cookie helper functions
+### 040. Implement the teacher's cookie helper functions
 
 **Type:** Website task. **Stage:** Browser JavaScript.
 
 **Teacher reference:** [resurse/js/cookies.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/cookies.js>).
 
-**Prerequisites:** [037](#issue-037).
+**Prerequisites:** [038](#issue-038).
 
 **Steps**
 
@@ -1154,15 +1182,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-040"></a>
+<a id="issue-041"></a>
 
-### 040. Add the school-project banner and remember acceptance
+### 041. Add the school-project banner and remember acceptance
 
 **Type:** Website task. **Stage:** Browser JavaScript.
 
 **Teacher reference:** [resurse/js/cookies.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/cookies.js>); [views/fragmente/footer.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/footer.ejs>).
 
-**Prerequisites:** [039](#issue-039), [013](#issue-013).
+**Prerequisites:** [040](#issue-040), [014](#issue-014).
 
 **Steps**
 
@@ -1172,16 +1200,16 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Acceptance criteria**
 
-- [ ] The banner hides after acceptance, stays hidden on reload while the cookie remains valid, and reappears after expiry. Verify behavior across homepage and FAQ paths.
+- [ ] The banner hides after acceptance, stays hidden on reload while the cookie remains valid, and reappears after expiry. Verify behavior across homepage and secondary-page paths.
 - [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
 
 **Practice modification in the teacher's project:** Change the expiry to a short interval and explain the resulting behavior.
 
 ---
 
-<a id="issue-041"></a>
+<a id="issue-042"></a>
 
-### 041. Create the Node package and understand dependency installation
+### 042. Create the Node package and understand dependency installation
 
 **Type:** Website task. **Stage:** Node and EJS.
 
@@ -1204,40 +1232,40 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-042"></a>
-
-### 042. Run an Express server and serve existing static resources
-
-**Type:** Website task. **Stage:** Node and EJS.
-
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
-
-**Prerequisites:** [041](#issue-041).
-
-**Steps**
-
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
-2. Create the server entry point using require, express, path, express.static and listen. Serve the current pages for this intermediate step and resources at /resurse. Use localhost:8080 as in the example. Add the teacher's explicit /favicon.ico route using res.sendFile.
-3. Check the acceptance criteria below and record the result in the PR or study notes.
-
-**Acceptance criteria**
-
-- [ ] Both current pages can be opened over HTTP and their assets load through the server. Explain that shared development uses Git branches/PRs rather than simultaneous edits to one checkout.
-- [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
-
-**Practice modification in the teacher's project:** Change the port and one resource route; explain which URLs change.
-
----
-
 <a id="issue-043"></a>
 
-### 043. Use server paths, global configuration and startup folders
+### 043. Run an Express server and serve existing static resources
 
 **Type:** Website task. **Stage:** Node and EJS.
 
 **Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
 
 **Prerequisites:** [042](#issue-042).
+
+**Steps**
+
+1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+2. Create the server entry point using require, express, path, express.static and listen. Serve the current homepage for this intermediate step and resources at /resurse. Use localhost:8080 as in the example. Add the teacher's explicit /favicon.ico route using res.sendFile.
+3. Check the acceptance criteria below and record the result in the PR or study notes.
+
+**Acceptance criteria**
+
+- [ ] The homepage can be opened over HTTP and their assets load through the server. Explain that shared development uses Git branches/PRs rather than simultaneous edits to one checkout.
+- [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
+
+**Practice modification in the teacher's project:** Change the port and one resource route; explain which URLs change.
+
+---
+
+<a id="issue-044"></a>
+
+### 044. Use server paths, global configuration and startup folders
+
+**Type:** Website task. **Stage:** Node and EJS.
+
+**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+
+**Prerequisites:** [043](#issue-043).
 
 **Steps**
 
@@ -1254,15 +1282,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-044"></a>
+<a id="issue-045"></a>
 
-### 044. Render the homepage with EJS instead of serving its HTML file
+### 045. Render the homepage with EJS instead of serving its HTML file
 
 **Type:** Website task. **Stage:** Node and EJS.
 
 **Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
 
-**Prerequisites:** [042](#issue-042).
+**Prerequisites:** [043](#issue-043).
 
 **Steps**
 
@@ -1279,15 +1307,15 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-045"></a>
+<a id="issue-046"></a>
 
-### 045. Extract the shared head fragment
+### 046. Extract the shared head fragment
 
 **Type:** Website task. **Stage:** Node and EJS.
 
 **Teacher reference:** [views/fragmente/head.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/head.ejs>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
 
-**Prerequisites:** [044](#issue-044), [014](#issue-014), [015](#issue-015).
+**Prerequisites:** [045](#issue-045), [015](#issue-015), [016](#issue-016).
 
 **Steps**
 
@@ -1304,20 +1332,20 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-046"></a>
+<a id="issue-047"></a>
 
-### 046. Extract shared navigation, header and footer fragments
+### 047. Extract shared navigation, header and footer fragments
 
 **Type:** Website task. **Stage:** Node and EJS.
 
 **Teacher reference:** [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>); [views/fragmente/footer.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/footer.ejs>).
 
-**Prerequisites:** [045](#issue-045), [002](#issue-002), [040](#issue-040).
+**Prerequisites:** [046](#issue-046), [002](#issue-002), [041](#issue-041).
 
 **Steps**
 
 1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
-2. Move the existing navigation/header into one header fragment and the footer into one footer fragment, following the teacher's include mechanism. Retain current element IDs, variables and functions.
+2. Move the navigation followed by the header into one header fragment and the footer into one footer fragment, following the teacher's order and include mechanism. Retain current element IDs, variables and functions.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
 **Acceptance criteria**
@@ -1329,31 +1357,6 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 ---
 
-<a id="issue-047"></a>
-
-### 047. Migrate the existing FAQ to EJS and shared fragments
-
-**Type:** Website task. **Stage:** Node and EJS.
-
-**Teacher reference:** [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>); [views/fragmente/head.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/head.ejs>); [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>); [views/fragmente/footer.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/footer.ejs>).
-
-**Prerequisites:** [046](#issue-046), [033](#issue-033).
-
-**Steps**
-
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
-2. Convert our existing FAQ page to an EJS page and reuse the same fragments. Keep faq.js, its function/variable names, question content and page-specific styles. Update links from faq.html to the chosen route.
-3. Check the acceptance criteria below and record the result in the PR or study notes.
-
-**Acceptance criteria**
-
-- [ ] FAQ search and details remain usable; homepage and FAQ share the same navigation and footer. No duplicate homepage FAQ is created.
-- [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
-
-**Practice modification in the teacher's project:** Change the shared logo link once and verify both pages.
-
----
-
 <a id="issue-048"></a>
 
 ### 048. Pass locals to a simple secondary page
@@ -1362,7 +1365,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [views/pagini/despre.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/despre.ejs>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
 
-**Prerequisites:** [046](#issue-046).
+**Prerequisites:** [047](#issue-047).
 
 **Steps**
 
@@ -1387,7 +1390,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
 
-**Prerequisites:** [047](#issue-047), [048](#issue-048).
+**Prerequisites:** [008](#issue-008), [048](#issue-048).
 
 **Steps**
 
@@ -1397,7 +1400,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Acceptance criteria**
 
-- [ ] All homepage aliases render the same page; FAQ and the secondary page resolve. The root is handled explicitly because /*pagina does not include it.
+- [ ] All homepage aliases render the same page; the secondary page resolves, and FAQ remains an anchor within the homepage. The root is handled explicitly because /*pagina does not include it.
 - [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
 
 **Practice modification in the teacher's project:** Move the wildcard before a specific route in a practice copy and explain the effect.
@@ -1412,7 +1415,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [resurse/scss/exemplu.scss](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/scss/exemplu.scss>).
 
-**Prerequisites:** [043](#issue-043).
+**Prerequisites:** [044](#issue-044).
 
 **Steps**
 
@@ -1487,7 +1490,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [resurse/scss/nav1.scss](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/scss/nav1.scss>); [resurse/css/nav1.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/nav1.css>); [resurse/css/nav.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/nav.css>); [resurse/lectiile_urmatoare/scss/nav.scss](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/scss/nav.scss>).
 
-**Prerequisites:** [027](#issue-027), [052](#issue-052).
+**Prerequisites:** [028](#issue-028), [052](#issue-052).
 
 **Steps**
 
@@ -1537,7 +1540,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [resurse/scss/customizare_bootstrap.scss](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/scss/customizare_bootstrap.scss>); [views/fragmente/head.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/head.ejs>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
 
-**Prerequisites:** [052](#issue-052), [045](#issue-045).
+**Prerequisites:** [052](#issue-052), [046](#issue-046).
 
 **Steps**
 
@@ -1562,7 +1565,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [resurse/json/erori.json](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/json/erori.json>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
 
-**Prerequisites:** [043](#issue-043).
+**Prerequisites:** [044](#issue-044).
 
 **Steps**
 
@@ -1587,7 +1590,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [views/pagini/eroare.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/eroare.ejs>); [resurse/css/eroare.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/eroare.css>).
 
-**Prerequisites:** [056](#issue-056), [046](#issue-046).
+**Prerequisites:** [056](#issue-056), [047](#issue-047).
 
 **Steps**
 
@@ -1637,7 +1640,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [resurse/json/galerie.json](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/json/galerie.json>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
 
-**Prerequisites:** [043](#issue-043), [008](#issue-008).
+**Prerequisites:** [044](#issue-044), [009](#issue-009).
 
 **Steps**
 
@@ -1687,7 +1690,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
 
-**Prerequisites:** [060](#issue-060), [032](#issue-032).
+**Prerequisites:** [060](#issue-060), [033](#issue-033).
 
 **Steps**
 
@@ -1712,7 +1715,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [readme-bd.txt](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/readme-bd.txt>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
 
-**Prerequisites:** [041](#issue-041).
+**Prerequisites:** [042](#issue-042).
 
 **Steps**
 
@@ -1812,7 +1815,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
 
-**Prerequisites:** [065](#issue-065), [042](#issue-042).
+**Prerequisites:** [065](#issue-065), [043](#issue-043).
 
 **Steps**
 
@@ -1862,7 +1865,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [views/pagini/produse.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/produse.ejs>).
 
-**Prerequisites:** [067](#issue-067), [046](#issue-046).
+**Prerequisites:** [067](#issue-067), [047](#issue-047).
 
 **Steps**
 
@@ -2047,7 +2050,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Acceptance criteria**
 
-- [ ] Empty input shows all current catalog rows; mixed case and leading/trailing spaces behave as in the teacher's prefix filter. Existing FAQ search stays separate.
+- [ ] Empty input shows all current catalog rows; mixed case and leading/trailing spaces behave as in the teacher's prefix filter. This catalog filter does not add a search feature to the homepage FAQ.
 - [ ] Explain the changed source and complete the practice modification below without simply copying a finished solution.
 
 **Practice modification in the teacher's project:** Replace startsWith with includes in a practice copy and explain the difference.
@@ -2237,7 +2240,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [resurse/css/calendar.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/calendar.css>).
 
-**Prerequisites:** [019](#issue-019), [023](#issue-023).
+**Prerequisites:** [020](#issue-020), [024](#issue-024).
 
 **Steps**
 
@@ -2262,7 +2265,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Teacher reference:** [resurse/lectiile_urmatoare/css/general-v.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/css/general-v.css>); [resurse/lectiile_urmatoare/css/general1000-v.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/css/general1000-v.css>).
 
-**Prerequisites:** [021](#issue-021), [027](#issue-027), [030](#issue-030), [031](#issue-031).
+**Prerequisites:** [022](#issue-022), [028](#issue-028), [031](#issue-031), [032](#issue-032).
 
 **Steps**
 
