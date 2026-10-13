@@ -21,7 +21,6 @@ Verified on 2026-10-13 against the supplied exemplu_cofetarie_19_oct archive and
 | Virtual basket | Saved selection of subject IDs |
 | Promotions / recipe content | Team-supplied study activities / selected study videos |
 
-The user confirmed the subject/concept/numeric/domain/semester mapping. The boolean is a proposed equivalent of the existing database field; it adds no new flow. Real subjects, concepts, semesters, chapter/page counts, estimated minutes, notices, contact information, images and videos must be provided or verified by the team. Mark practice data clearly. No unverified curriculum or official announcements are supplied here.
 
 ## How to use the roadmap
 
@@ -187,8 +186,6 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/fragmente/head.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/head.ejs>).
-
 **Prerequisites:** Current main-branch website.
 
 **Steps**
@@ -262,7 +259,6 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
 
 **Prerequisites:** [003](#issue-003).
 
@@ -287,8 +283,6 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
-
 **Prerequisites:** [003](#issue-003).
 
 **Steps**
@@ -311,8 +305,6 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 ### 006. Represent the class schedule as an HTML table
 
 **Type:** Website task. **Stage:** HTML.
-
-**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
 
 **Prerequisites:** [003](#issue-003).
 
