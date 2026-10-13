@@ -1,7 +1,5 @@
 # INFO ID 2026 — Complete learning issue roadmap
 
-This consolidated draft replaces the earlier 51-issue draft. It contains 86 numbered tasks: 80 website tasks and 6 isolated study exercises. Issue 002 is the explicitly requested clickable-logo addition; the remaining mechanisms are traced to the supplied teacher archive. Numbers below are roadmap IDs, not GitHub issue numbers. Do not create any issues automatically.
-
 Verified on 2026-10-13 against the supplied exemplu_cofetarie_19_oct archive and [Website main at 55e6abce3a955b05210a033ae5511870c16675a0](https://github.com/infoid26/Website/tree/55e6abce3a955b05210a033ae5511870c16675a0).
 
 ## Agreed content mapping
