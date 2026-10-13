@@ -1,6 +1,6 @@
 # INFO ID 2026 — Complete learning issue roadmap
 
-Verified on 2026-10-13 against the supplied exemplu_cofetarie_19_oct archive and [Website main at 55e6abce3a955b05210a033ae5511870c16675a0](https://github.com/infoid26/Website/tree/55e6abce3a955b05210a033ae5511870c16675a0).
+Verified on 2026-10-13 against the supplied exemplu_cofetarie_19_oct archive and [Website main](https://github.com/infoid26/Website).
 
 ## Agreed content mapping
 
