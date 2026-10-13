@@ -1,8 +1,10 @@
 Acest ghid explică pas cu pas cum poți contribui la repository-ul nostru GitHub folosind **Visual Studio Code**, fără să fie nevoie să folosești comenzi Git în terminal.
 
+Începem prin a alege un task. Intram la https://github.com/infoid26/Website/issues si alegem un issue liber. La Assignees, apasam Assign yourself. Pe panoul Kanban il mutam la "In progress". Pentru primul task, luati ceva mic.
+
 Workflow-ul este:
 
-**Clone Repository → Create Branch → Modify Files → Commit → Publish/Sync → Pull Request**
+**Kanban:Assign Issue → Clone Repository → Create Branch → Modify Files → Commit → Publish/Sync → Pull Request → Approved → Kanban:Done  **
 
 Repository-ul proiectului este:
 
