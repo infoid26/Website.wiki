@@ -2,7 +2,7 @@
 
 
 
-Verified on 2026-10-13 against the supplied exemplu_cofetarie_19_oct archive and [Website main](https://github.com/infoid26/Website).
+Verified against the supplied exemplu_cofetarie_19_oct archive and [Website main](https://github.com/infoid26/Website).
 
 ## Agreed content mapping
 
@@ -22,9 +22,11 @@ Verified on 2026-10-13 against the supplied exemplu_cofetarie_19_oct archive and
 | Promotions / recipe content | Team-supplied study activities / selected study videos |
 
 
+Teacher references below are paths relative to the root of your own local copy of exemplu_cofetarie_19_oct. A suffix such as :277 means line 277. Open those files locally to compare the examples.
+
 ## How to use the roadmap
 
-1. Read the source linked in each issue before changing our site. Dependencies refer to roadmap IDs.
+1. Open the source path listed in each issue before changing our site. Dependencies refer to roadmap IDs.
 2. Use HTML first, then CSS, small browser scripts, Node/EJS, SCSS, JSON/images, PostgreSQL and catalog scripts. Open only issues whose prerequisites are available; do not assign later database tasks to someone who has not practiced the earlier stages.
 3. Preserve existing variable/function names. Moving content into the homepage, resurse or EJS is not a reason to rename reused code. New names should be agreed in the implementing issue.
 4. Match the teacher's structure: FAQ questions belong on the homepage inside index-intrebari. Move reusable existing FAQ content there, remove the dedicated page and its search/category/sidebar features, and learn the teacher's details/summary, counters and open-state styles in that section.
@@ -186,11 +188,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
+**Teacher reference:** `index.html`; `views/fragmente/head.ejs`.
+
 **Prerequisites:** Current main-branch website.
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Move our existing CSS, JavaScript and images into resurse/css, resurse/js and resurse/imagini. Update their references in index.html and faq.html. Keep existing variable and function names.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -209,13 +213,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>).
+**Teacher reference:** `views/fragmente/header.ejs`.
 
 **Prerequisites:** [001](#issue-001).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Wrap the existing main logo in a homepage anchor in the site header. This is the user's explicit addition; the teacher's header does not implement a clickable logo.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -234,13 +238,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
+**Teacher reference:** `index.html`; `views/pagini/index.ejs`.
 
 **Prerequisites:** [001](#issue-001).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Replace the homepage construction placeholder with one welcome section, using hgroup, h2, a subtitle and introductory paragraphs. Retain the existing page h1.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -259,12 +263,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
+**Teacher reference:** `index.html`; `views/pagini/index.ejs`.
 
 **Prerequisites:** [003](#issue-003).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt the teacher's promotions articles into class study activities or opportunities supplied by the team. Use article, h3, ordered lists, b/strong, i with lang, abbr with title, and s/ins only where their meaning is justified.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -283,11 +288,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
+**Teacher reference:** `index.html`; `views/pagini/index.ejs`.
+
 **Prerequisites:** [003](#issue-003).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt the homepage product overview into a short overview of subjects and concepts. Use nested sections, h3 and unordered lists. This is an overview, distinct from the later full database catalog, as in the teacher's homepage and products page.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -306,11 +313,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
+**Teacher reference:** `index.html`; `views/pagini/index.ejs`.
+
 **Prerequisites:** [003](#issue-003).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use the teacher's thead/tbody, th/td, br and rowspan structure to show a team-confirmed class schedule. Keep the existing PDF link. Choose merged cells that reflect the real schedule.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -329,13 +338,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
+**Teacher reference:** `index.html`; `views/pagini/index.ejs`.
 
 **Prerequisites:** [003](#issue-003).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt the announcements section into class notices. Use time with machine-readable datetime, strong and adjacent span elements as in the example.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -354,7 +363,7 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
+**Teacher reference:** `index.html`; `views/pagini/index.ejs`.
 
 **Prerequisites:** [003](#issue-003).
 
@@ -380,13 +389,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
+**Teacher reference:** `index.html`; `views/pagini/index.ejs`.
 
 **Prerequisites:** [003](#issue-003).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use figure, img and figcaption for presentation images and one static gallery. The teacher has three explicitly placed figures plus a fourth unassigned figure in the current version; study that distinction. Use supplied class-related images.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -405,13 +414,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
+**Teacher reference:** `index.html`; `views/pagini/index.ejs`.
 
 **Prerequisites:** [009](#issue-009).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Create suitable versions of one supplied presentation image. Add picture with ordered source elements and the teacher's 700px and 1200px media conditions, followed by an img fallback.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -430,13 +439,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
+**Teacher reference:** `index.html`; `views/pagini/index.ejs`.
 
 **Prerequisites:** [003](#issue-003).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use a team-supplied presentation or study clip to reproduce video, multiple source formats, playsinline, autoplay, loop and muted. Keep the markup separate from the later video decoration styles.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -455,13 +464,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [resurse/video/tracks/captions-ciocolata.vtt](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/video/tracks/captions-ciocolata.vtt>); [resurse/video/tracks/captions-ciocolata-en.vtt](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/video/tracks/captions-ciocolata-en.vtt>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
+**Teacher reference:** `resurse/video/tracks/captions-ciocolata.vtt`; `resurse/video/tracks/captions-ciocolata-en.vtt`; `views/pagini/index.ejs`.
 
 **Prerequisites:** [011](#issue-011).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Write Romanian and English WebVTT captions for the chosen clip and connect them through track, kind, srclang, label and default. Study the embedded caption data URLs in the teacher's EJS page as an alternate representation.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -480,13 +489,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
+**Teacher reference:** `index.html`; `views/pagini/index.ejs`.
 
 **Prerequisites:** [003](#issue-003).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt the recipe links into team-selected study video links. Use one iframe with a name and multiple anchors whose target matches it; preserve the teacher's mechanism without JavaScript.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -505,13 +514,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>); [views/fragmente/footer.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/footer.ejs>).
+**Teacher reference:** `index.html`; `views/fragmente/footer.ejs`.
 
 **Prerequisites:** [001](#issue-001).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Retain our existing community links and copyright. Add a legitimate contact address/mailto or tel link where the team supplies one, and a same-origin download example using our existing schedule or an approved asset. Study the teacher's character entities.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -530,13 +539,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** HTML.
 
-**Teacher reference:** [views/fragmente/head.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/head.ejs>); [resurse/imagini/favicon/site.webmanifest](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/imagini/favicon/site.webmanifest>); [exemplu-1.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/exemplu-1.html>).
+**Teacher reference:** `views/fragmente/head.ejs`; `resurse/imagini/favicon/site.webmanifest`; `exemplu-1.html`.
 
 **Prerequisites:** [001](#issue-001).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Extend the already completed favicon issue #12 with the teacher's PNG/SVG/ICO links, apple-touch-icon and manifest where generated formats are available. Set our site's name and matching icon paths.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -555,13 +564,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>); [views/fragmente/head.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/head.ejs>).
+**Teacher reference:** `resurse/css/general.css`; `views/fragmente/head.ejs`.
 
 **Prerequisites:** [001](#issue-001).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Separate navigation, schedule, homepage FAQ, gallery and video styles following the teacher's stylesheet responsibilities. Preserve existing names where they are reused. Use CSS imports and linked responsive files as in the teacher's project; record load order before moving rules.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -580,13 +589,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
+**Teacher reference:** `resurse/css/general.css`.
 
 **Prerequisites:** [016](#issue-016).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Replace repeated theme values with CSS custom properties, without gratuitously renaming existing properties. Use root font-size, rem/em, padding, margins, borders, min-width and box-sizing as illustrated by the teacher.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -605,13 +614,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [views/fragmente/head.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/head.ejs>); [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
+**Teacher reference:** `views/fragmente/head.ejs`; `resurse/css/general.css`.
 
 **Prerequisites:** [017](#issue-017).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use the teacher's preconnect/font stylesheet and Font Awesome stylesheet mechanisms for a team-selected font and the existing navigation. Match the CSS font-family to a family actually loaded.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -630,13 +639,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
+**Teacher reference:** `resurse/css/general.css`.
 
 **Prerequisites:** [017](#issue-017).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt the teacher's multiple background-image layers, repeat, size, fixed attachment and translucent main background to approved class visuals.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -655,13 +664,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>); [index.html](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.html>).
+**Teacher reference:** `resurse/css/general.css`; `index.html`.
 
 **Prerequisites:** [008](#issue-008), [004](#issue-004), [005](#issue-005), [006](#issue-006), [007](#issue-007), [009](#issue-009), [017](#issue-017).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use three columns, grid-template-areas, grid-area and gaps for our homepage sections. Place the actual FAQ section in the index-intrebari named area, as in the teacher's homepage; do not substitute a link to a separate page. Account for the fourth figure's automatic placement.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -680,13 +689,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/general1000.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general1000.css>); [views/fragmente/head.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/head.ejs>).
+**Teacher reference:** `resurse/css/general1000.css`; `views/fragmente/head.ejs`.
 
 **Prerequisites:** [020](#issue-020).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Add the teacher's 1000px responsive stylesheet mechanism: two columns, rearranged areas, reduced root font size and outer padding; include the circular presentation-image treatment.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -705,13 +714,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/general700.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general700.css>); [resurse/css/galerie-statica-500.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/galerie-statica-500.css>).
+**Teacher reference:** `resurse/css/general700.css`; `resurse/css/galerie-statica-500.css`.
 
 **Prerequisites:** [021](#issue-021).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use the teacher's 700px block flow and 500px gallery rules, reduced root font size, and hiding of the decorated local video/iframe area at the illustrated breakpoints. Do not invent a separate mobile site.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -730,13 +739,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
+**Teacher reference:** `resurse/css/general.css`.
 
 **Prerequisites:** [020](#issue-020).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Apply the teacher's border-image example to a suitable class section and border/radius/shadow treatment to nested overview sections. Use an approved decorative asset.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -755,13 +764,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
+**Teacher reference:** `resurse/css/general.css`.
 
 **Prerequisites:** [007](#issue-007), [017](#issue-017).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Apply datetime attribute substring selectors and adjacent-sibling selectors to selected announcement months. Use descendant and direct-child selectors where illustrated.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -780,13 +789,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
+**Teacher reference:** `resurse/css/general.css`.
 
 **Prerequisites:** [010](#issue-010), [019](#issue-019).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use float, width, nested masks, mask-repeat and mask-size for the presentation image and adjacent introduction text, following the teacher's two mask directions.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -805,13 +814,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
+**Teacher reference:** `resurse/css/general.css`.
 
 **Prerequisites:** [025](#issue-025).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt hr.prajituri with two approved images, independent background sizes, repeat-x/space and clear:both.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -830,13 +839,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/nav.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/nav.css>); [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>).
+**Teacher reference:** `resurse/css/nav.css`; `views/fragmente/header.ejs`.
 
 **Prerequisites:** [016](#issue-016), [017](#issue-017).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Reshape our existing navigation to follow the teacher's arrangement: navigation before the header, a homepage submenu with section anchors including FAQ, a secondary-page menu, and a catalog menu. Use the teacher's width/height variables, line-height, list reset and flex arrangement. Community URLs remain footer content; no separate FAQ menu destination remains.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -855,13 +864,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/nav.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/nav.css>).
+**Teacher reference:** `resurse/css/nav.css`.
 
 **Prerequisites:** [027](#issue-027).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Add scaleY, transform-origin, opacity, animation duration and transitions from the teacher's submenu example to our existing submenus.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -880,13 +889,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/nav1000.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/nav1000.css>); [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>).
+**Teacher reference:** `resurse/css/nav1000.css`; `views/fragmente/header.ejs`.
 
 **Prerequisites:** [018](#issue-018), [027](#issue-027).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use separate text/icon representations and the teacher's 1000px stylesheet rules; reuse existing labels and destinations.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -905,13 +914,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/nav700.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/nav700.css>); [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>).
+**Teacher reference:** `resurse/css/nav700.css`; `views/fragmente/header.ejs`.
 
 **Prerequisites:** [028](#issue-028), [029](#issue-029).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use label/for, a hidden checkbox, the adjacent sibling :checked selector, absolute positioning and the teacher's scale opening animation.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -930,13 +939,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>); [views/fragmente/footer.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/footer.ejs>).
+**Teacher reference:** `resurse/css/general.css`; `views/fragmente/footer.ejs`.
 
 **Prerequisites:** [014](#issue-014), [017](#issue-017).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt the teacher's top anchor, fixed placement, absolute child triangle, border geometry, pseudo-element decoration, opacity and hover effect.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -955,13 +964,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>).
+**Teacher reference:** `resurse/css/general.css`.
 
 **Prerequisites:** [013](#issue-013), [017](#issue-017).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use flex-direction, block links, rounded top corners, gradient backgrounds and hover transitions for the existing named-iframe links.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -980,13 +989,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/galerie-statica.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/galerie-statica.css>); [resurse/css/galerie-statica-500.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/galerie-statica-500.css>).
+**Teacher reference:** `resurse/css/galerie-statica.css`; `resurse/css/galerie-statica-500.css`.
 
 **Prerequisites:** [009](#issue-009), [022](#issue-022).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use three columns, separate gaps, counter-reset, counter-increment and upper-alpha generated caption prefixes. Study the unusual initial counter value 3 and increment 2 in the source.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1005,13 +1014,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/faq.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/faq.css>).
+**Teacher reference:** `resurse/css/faq.css`.
 
 **Prerequisites:** [008](#issue-008), [016](#issue-016), [017](#issue-017).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Style the migrated homepage details/summary section with generated numbering, the teacher's rotated image marker, details[open], custom summary marker and answer border. Scope the rules to the homepage FAQ section.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1030,13 +1039,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/orar.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/orar.css>).
+**Teacher reference:** `resurse/css/orar.css`.
 
 **Prerequisites:** [006](#issue-006), [017](#issue-017).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Apply border-collapse, cell borders, padding, counter reset/increment, first-child and nth-child selectors and generated row-code prefixes. Choose actual schedule grouping rather than inventing a weekday/weekend split.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1055,13 +1064,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/video.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/video.css>).
+**Teacher reference:** `resurse/css/video.css`.
 
 **Prerequisites:** [011](#issue-011), [022](#issue-022).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Reproduce the relative container, transformed decorative image, absolute centering wrapper, flex centering, clipping, rounded video and pseudo-element shadow. Use an approved class visual in place of the plate.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1080,13 +1089,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** CSS.
 
-**Teacher reference:** [resurse/css/video.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/video.css>).
+**Teacher reference:** `resurse/css/video.css`.
 
 **Prerequisites:** [012](#issue-012), [036](#issue-036).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use ::cue to style caption background, color and font size, including the teacher's 1000px media variation.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1105,13 +1114,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Browser JavaScript.
 
-**Teacher reference:** [resurse/js/schimba_tema.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/schimba_tema.js>); [resurse/css/general.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/general.css>); [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>).
+**Teacher reference:** `resurse/js/schimba_tema.js`; `resurse/css/general.css`; `views/fragmente/header.ejs`.
 
 **Prerequisites:** [017](#issue-017).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Add one theme button and a DOMContentLoaded handler. Use getElementById and classList.toggle on body.dark, starting with event handling and conditions before persistence.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1130,13 +1139,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Browser JavaScript.
 
-**Teacher reference:** [resurse/js/tema.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/tema.js>); [resurse/js/schimba_tema.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/schimba_tema.js>); [resurse/lectiile_urmatoare/js/tema.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/js/tema.js>).
+**Teacher reference:** `resurse/js/tema.js`; `resurse/js/schimba_tema.js`; `resurse/lectiile_urmatoare/js/tema.js`.
 
 **Prerequisites:** [038](#issue-038).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Save the dark preference using setItem/removeItem and restore it when the body exists. Compare the teacher's active split scripts with the alternate combined script, using only one implementation in our site.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1155,13 +1164,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Browser JavaScript.
 
-**Teacher reference:** [resurse/js/cookies.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/cookies.js>).
+**Teacher reference:** `resurse/js/cookies.js`.
 
 **Prerequisites:** [038](#issue-038).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Study and implement setCookie, getCookie and deleteCookie, using Date, UTC expiry, template literals, split, trim, startsWith and return. Keep the teacher's function names when using them.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1180,13 +1189,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Browser JavaScript.
 
-**Teacher reference:** [resurse/js/cookies.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/cookies.js>); [views/fragmente/footer.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/footer.ejs>).
+**Teacher reference:** `resurse/js/cookies.js`; `views/fragmente/footer.ejs`.
 
 **Prerequisites:** [040](#issue-040), [014](#issue-014).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Add the teacher's project banner and acceptance button to the footer. Read acceptat_banner on load and hide the banner when accepted; preserve the example's 60000ms expiry.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1205,13 +1214,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Node and EJS.
 
-**Teacher reference:** [package.json](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/package.json>); [package-lock.json](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/package-lock.json>).
+**Teacher reference:** `package.json`; `package-lock.json`.
 
 **Prerequisites:** [001](#issue-001).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Create our package.json for the server stage and initially install Express and EJS. Inspect the teacher's remaining dependencies, installing them in their own later tasks. Keep node_modules excluded by the existing .gitignore.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1230,13 +1239,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Node and EJS.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `index.js`.
 
 **Prerequisites:** [042](#issue-042).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Create the server entry point using require, express, path, express.static and listen. Serve the current homepage for this intermediate step and resources at /resurse. Use localhost:8080 as in the example. Add the teacher's explicit /favicon.ico route using res.sendFile.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1255,13 +1264,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Node and EJS.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `index.js`.
 
 **Prerequisites:** [043](#issue-043).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Study __dirname, __filename, process.cwd, path.join and the teacher's obGlobal object. Reproduce only directories needed by active behavior; inspect temp/temp1/poze_uploadate as preparatory folders, not upload features.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1280,13 +1289,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Node and EJS.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
+**Teacher reference:** `index.js`; `views/pagini/index.ejs`.
 
 **Prerequisites:** [043](#issue-043).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Set view engine to ejs, move our homepage markup into views/pagini, and introduce res.render. Explain server-rendered HTML and why EJS files are not directly opened in the browser.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1305,13 +1314,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Node and EJS.
 
-**Teacher reference:** [views/fragmente/head.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/head.ejs>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>).
+**Teacher reference:** `views/fragmente/head.ejs`; `views/pagini/index.ejs`.
 
 **Prerequisites:** [045](#issue-045), [015](#issue-015), [016](#issue-016).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Move shared charset, viewport, favicon, CSS, font and script references into views/fragmente/head.ejs. Keep page-specific title, description and script/style needs at the appropriate page level.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1330,13 +1339,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Node and EJS.
 
-**Teacher reference:** [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>); [views/fragmente/footer.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/footer.ejs>).
+**Teacher reference:** `views/fragmente/header.ejs`; `views/fragmente/footer.ejs`.
 
 **Prerequisites:** [046](#issue-046), [002](#issue-002), [041](#issue-041).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Move the navigation followed by the header into one header fragment and the footer into one footer fragment, following the teacher's order and include mechanism. Retain current element IDs, variables and functions.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1355,13 +1364,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Node and EJS.
 
-**Teacher reference:** [views/pagini/despre.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/despre.ejs>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `views/pagini/despre.ejs`; `index.js`.
 
 **Prerequisites:** [047](#issue-047).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use the teacher's minimal despre page to learn res.render locals and include reuse. Supply a small confirmed class description or welcome value. Study <% code %>, escaped <%= value %> and raw <%- markup %>.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1380,13 +1389,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Node and EJS.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `index.js`.
 
 **Prerequisites:** [008](#issue-008), [048](#issue-048).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Reproduce /, /index and /home aliases and the Express 5 named wildcard route after specific routes. Use the teacher's res.render callback and res.send behavior for generic page lookup.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1405,13 +1414,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** SCSS and Bootstrap.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [resurse/scss/exemplu.scss](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/scss/exemplu.scss>).
+**Teacher reference:** `index.js`; `resurse/scss/exemplu.scss`.
 
 **Prerequisites:** [044](#issue-044).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Install Sass and implement compileazaScss with optional output path, basename/extname handling, isAbsolute/path.join, sass.compile and writeFileSync. Begin with the teacher's small example.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1430,13 +1439,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** SCSS and Bootstrap.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [backup/resurse/css/exemplu.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/backup/resurse/css/exemplu.css>).
+**Teacher reference:** `index.js`; `backup/resurse/css/exemplu.css`.
 
 **Prerequisites:** [050](#issue-050).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Extend the compilation function with existsSync, recursive mkdirSync and copyFileSync before replacing an existing CSS file.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1455,13 +1464,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** SCSS and Bootstrap.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `index.js`.
 
 **Prerequisites:** [051](#issue-051).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use readdirSync and extname to compile source SCSS files at startup, then fs.watch change/rename events and an existence check to recompile changed files.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1480,13 +1489,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** SCSS and Bootstrap.
 
-**Teacher reference:** [resurse/scss/nav1.scss](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/scss/nav1.scss>); [resurse/css/nav1.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/nav1.css>); [resurse/css/nav.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/nav.css>); [resurse/lectiile_urmatoare/scss/nav.scss](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/scss/nav.scss>).
+**Teacher reference:** `resurse/scss/nav1.scss`; `resurse/css/nav1.css`; `resurse/css/nav.css`; `resurse/lectiile_urmatoare/scss/nav.scss`.
 
 **Prerequisites:** [028](#issue-028), [052](#issue-052).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Translate our existing menu rules into nested SCSS with & hover selectors, preserving selectors. Inspect the teacher's nav1.scss versus linked nav.css mismatch and deliberately choose the output the page loads.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1505,13 +1514,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Study exercise. **Stage:** SCSS and Bootstrap.
 
-**Teacher reference:** [resurse/scss/exemplu.scss](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/scss/exemplu.scss>); [resurse/css/exemplu.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/exemplu.css>); [resurse/scss/output.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/scss/output.css>).
+**Teacher reference:** `resurse/scss/exemplu.scss`; `resurse/css/exemplu.css`; `resurse/scss/output.css`.
 
 **Prerequisites:** [050](#issue-050).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use the teacher's %grup-util and @extend example in an isolated practice copy. Explain reusable declarations and the generated #box rules; no arbitrary extra box is added to the class homepage.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1530,13 +1539,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** SCSS and Bootstrap.
 
-**Teacher reference:** [resurse/scss/customizare_bootstrap.scss](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/scss/customizare_bootstrap.scss>); [views/fragmente/head.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/head.ejs>); [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `resurse/scss/customizare_bootstrap.scss`; `views/fragmente/head.ejs`; `views/pagini/index.ejs`; `index.js`.
 
 **Prerequisites:** [052](#issue-052), [046](#issue-046).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Install the teacher's Bootstrap dependency, expose its dist directory at /dist, compile @use with primary/secondary color overrides and load the customized CSS. Use the same single button example and script inclusion.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1555,13 +1564,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Errors.
 
-**Teacher reference:** [resurse/json/erori.json](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/json/erori.json>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `resurse/json/erori.json`; `index.js`.
 
 **Prerequisites:** [044](#issue-044).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Create error definitions with cale_baza, eroare_default and info_erori. Implement initErori using readFileSync, UTF-8 conversion, JSON.parse and image path composition.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1580,13 +1589,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Errors.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [views/pagini/eroare.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/eroare.ejs>); [resurse/css/eroare.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/eroare.css>).
+**Teacher reference:** `index.js`; `views/pagini/eroare.ejs`; `resurse/css/eroare.css`.
 
 **Prerequisites:** [056](#issue-056), [047](#issue-047).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Implement afisareEroare using find, optional title/text/image arguments, default fallback, the status flag and res.render. Build the teacher's two-column image/text styling and shared fragments.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1605,13 +1614,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Errors.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `index.js`.
 
 **Prerequisites:** [049](#issue-049), [057](#issue-057).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Connect the error renderer to the named wildcard: reject direct .ejs URLs with 400, resource-folder URLs with 403 and missing views with 404. Study callback errors separately from synchronous try/catch.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1630,13 +1639,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Gallery JSON and images.
 
-**Teacher reference:** [resurse/json/galerie.json](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/json/galerie.json>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `resurse/json/galerie.json`; `index.js`.
 
 **Prerequisites:** [044](#issue-044), [009](#issue-009).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Install Sharp for the next task and implement the JSON-loading part of initImagini. Use cale_galerie and an array of filename/description/month-list objects.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1655,13 +1664,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Gallery JSON and images.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `index.js`.
 
 **Prerequisites:** [059](#issue-059).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Create the mediu directory when needed, split source filenames, resize to width 300 and write WebP thumbnails. Add browser-facing original and thumbnail paths to metadata.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1680,13 +1689,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Gallery JSON and images.
 
-**Teacher reference:** [views/pagini/index.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/index.ejs>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `views/pagini/index.ejs`; `index.js`.
 
 **Prerequisites:** [060](#issue-060), [033](#issue-033).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Pass imagini through the homepage route; replace only the static gallery's repeated figures with an EJS loop and picture sources. Use Date.getMonth, includes and optional chaining for month availability.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1705,13 +1714,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** PostgreSQL and catalog.
 
-**Teacher reference:** [readme-bd.txt](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/readme-bd.txt>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `readme-bd.txt`; `index.js`.
 
 **Prerequisites:** [042](#issue-042).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Install or access PostgreSQL, create a dedicated UTF-8 study database and application role using pgAdmin as demonstrated by the teacher. Understand server, database, role and connection parameters; grant the needed table/sequence privileges.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1730,13 +1739,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** PostgreSQL and catalog.
 
-**Teacher reference:** [prajituri.sql](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/prajituri.sql>).
+**Teacher reference:** `prajituri.sql`.
 
 **Prerequisites:** [062](#issue-062).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt categ_prajitura into subject domains and tipuri_produse into semesters, according to the agreed mapping. Use team-supplied curriculum values rather than claiming a complete official list.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1755,13 +1764,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** PostgreSQL and catalog.
 
-**Teacher reference:** [prajituri.sql](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/prajituri.sql>).
+**Teacher reference:** `prajituri.sql`.
 
 **Prerequisites:** [063](#issue-063).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt the product schema into a subject schema: ID/name/description, NUMERIC study minutes, integer pages and chapters, semester/domain enums, concept-array, boolean introductory-material flag, image and addition timestamp. Preserve primary key, UNIQUE, NOT NULL, CHECK and DEFAULT roles.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1780,13 +1789,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** PostgreSQL and catalog.
 
-**Teacher reference:** [prajituri.sql](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/prajituri.sql>).
+**Teacher reference:** `prajituri.sql`.
 
 **Prerequisites:** [064](#issue-064).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Insert team-provided or clearly labeled practice data. Include concepts as PostgreSQL arrays, true/false, decimal minutes, defaults and image filenames. Use samples with equal primary numeric values, different names and values on filter boundaries.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1805,13 +1814,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** PostgreSQL and catalog.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>).
+**Teacher reference:** `index.js`.
 
 **Prerequisites:** [065](#issue-065), [043](#issue-043).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Install pg, configure pg.Client with our database parameters and connect. Run a small query to inspect the callback, errors and rows before building routes.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1830,13 +1839,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** PostgreSQL and catalog.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [views/pagini/produse.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/produse.ejs>).
+**Teacher reference:** `index.js`; `views/pagini/produse.ejs`.
 
 **Prerequisites:** [066](#issue-066), [063](#issue-063).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Study enum_range, unnest and the query result field. Read the subject-domain enum and pass its rows to the catalog page as dropdown options.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1855,13 +1864,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** PostgreSQL and catalog.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [views/pagini/produse.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/produse.ejs>).
+**Teacher reference:** `index.js`; `views/pagini/produse.ejs`.
 
 **Prerequisites:** [067](#issue-067), [047](#issue-047).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt the /produse mechanism into our subject catalog route and page. Query the subjects, iterate through rows in EJS, and show name, study minutes, pages, chapters, domain, image and stable ID-based links. Handle errors from both the enum query and the catalog query using the existing error renderer.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1880,13 +1889,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** PostgreSQL and catalog.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>).
+**Teacher reference:** `index.js`; `views/fragmente/header.ejs`.
 
 **Prerequisites:** [068](#issue-068).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt req.query.tip into a semester query parameter and add corresponding catalog submenu destinations. Keep full-catalog and semester-specific routes using the same page. Learn a parameterized WHERE query for the supplied value.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1905,13 +1914,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** PostgreSQL and catalog.
 
-**Teacher reference:** [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [views/pagini/produs.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/produs.ejs>).
+**Teacher reference:** `index.js`; `views/pagini/produs.ejs`.
 
 **Prerequisites:** [068](#issue-068), [057](#issue-057).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt /produs/:id into the subject detail route. Read req.params, query one row using a parameter value, inspect rowCount and render all detail fields, including concept array, boolean and timestamp. Validate the requested ID before querying and reuse the database error case for failed queries.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1930,13 +1939,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** PostgreSQL and catalog.
 
-**Teacher reference:** [resurse/css/produse.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/produse.css>).
+**Teacher reference:** `resurse/css/produse.css`.
 
 **Prerequisites:** [068](#issue-068).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt the teacher's two-column product grid, rounded/clipped cards, heading color, image border, flex information row and positioned selection label to the subject cards.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1955,13 +1964,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** PostgreSQL and catalog.
 
-**Teacher reference:** [resurse/css/produs.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/produs.css>).
+**Teacher reference:** `resurse/css/produs.css`.
 
 **Prerequisites:** [070](#issue-070).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt the centered limited-width detail article, name/value font weights, nth-of-type odd/even backgrounds, image sizing and the 700px width rule.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -1980,13 +1989,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Catalog JavaScript.
 
-**Teacher reference:** [views/pagini/produse.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/produse.ejs>).
+**Teacher reference:** `views/pagini/produse.ejs`.
 
 **Prerequisites:** [068](#issue-068).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Add labeled name input, grouped radio inputs for page-count intervals plus All, a minimum-study-minutes range with displayed value, domain select, filter/reset buttons and ascending/descending sort buttons. Use the teacher's structure.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2005,13 +2014,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Catalog JavaScript.
 
-**Teacher reference:** [resurse/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/produse.js>); [views/pagini/produse.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/produse.ejs>).
+**Teacher reference:** `resurse/js/produse.js`; `views/pagini/produse.ejs`.
 
 **Prerequisites:** [073](#issue-073).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Add the catalog page script and a change handler that updates the adjacent range-value span. Learn function callbacks, this and template literals on this small feature.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2030,13 +2039,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Catalog JavaScript.
 
-**Teacher reference:** [resurse/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/produse.js>).
+**Teacher reference:** `resurse/js/produse.js`.
 
 **Prerequisites:** [074](#issue-074).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Read the name input using value, trim and toLowerCase; loop through the card collection and compare normalized names with startsWith. Show/hide the cards.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2055,13 +2064,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Catalog JavaScript.
 
-**Teacher reference:** [resurse/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/produse.js>).
+**Teacher reference:** `resurse/js/produse.js`.
 
 **Prerequisites:** [075](#issue-075).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use getElementsByName, checked, split, destructuring or equivalent array access, parseInt and a loop with break to read the selected interval. Apply lower-inclusive, upper-exclusive page ranges and the All option.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2080,13 +2089,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Catalog JavaScript.
 
-**Teacher reference:** [resurse/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/produse.js>); [resurse/lectiile_urmatoare/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/js/produse.js>).
+**Teacher reference:** `resurse/js/produse.js`; `resurse/lectiile_urmatoare/js/produse.js`.
 
 **Prerequisites:** [076](#issue-076).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Parse study minutes with parseFloat, compare against the range minimum, read the selected domain, and combine name/page/minute/domain predicates using logical AND. Study the active >= comparison versus the alternate strict > comparison.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2105,13 +2114,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Catalog JavaScript.
 
-**Teacher reference:** [resurse/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/produse.js>); [resurse/lectiile_urmatoare/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/js/produse.js>).
+**Teacher reference:** `resurse/js/produse.js`; `resurse/lectiile_urmatoare/js/produse.js`.
 
 **Prerequisites:** [077](#issue-077).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Implement the reset button. Compare the active script's partial reset with the alternate script's complete reset of text, range, range label, domain and radios; restore all current catalog cards.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2130,13 +2139,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Catalog JavaScript.
 
-**Teacher reference:** [resurse/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/produse.js>); [resurse/lectiile_urmatoare/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/js/produse.js>).
+**Teacher reference:** `resurse/js/produse.js`; `resurse/lectiile_urmatoare/js/produse.js`.
 
 **Prerequisites:** [077](#issue-077).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Convert the card collection using Array.from, sort with a comparator, use the primary numeric difference and localeCompare for ties, multiply by direction, and reorder existing nodes with appendChild.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2155,13 +2164,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Catalog JavaScript.
 
-**Teacher reference:** [resurse/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/produse.js>); [resurse/lectiile_urmatoare/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/js/produse.js>).
+**Teacher reference:** `resurse/js/produse.js`; `resurse/lectiile_urmatoare/js/produse.js`.
 
 **Prerequisites:** [079](#issue-079).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Read keyboard event key/altKey, sum study minutes of visible cards, create one result paragraph, insert it and remove it after 2000ms. Compare inline display checks with the alternate getComputedStyle approach.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2180,13 +2189,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Website task. **Stage:** Catalog JavaScript.
 
-**Teacher reference:** [resurse/js/produse-cos.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/produse-cos.js>); [views/pagini/produse.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/pagini/produse.ejs>).
+**Teacher reference:** `resurse/js/produse-cos.js`; `views/pagini/produse.ejs`.
 
 **Prerequisites:** [068](#issue-068), [071](#issue-071), [078](#issue-078).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Adapt the teacher's virtual basket into selected subjects. Store a comma-separated ID list in localStorage; restore boxes using querySelector, and use onchange, push/indexOf/splice and join to add/remove IDs.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2205,13 +2214,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Study exercise. **Stage:** Study-only source files.
 
-**Teacher reference:** [resurse/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/produse.js>); [resurse/lectiile_urmatoare/js/produse.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/js/produse.js>); [resurse/js/produse-cos.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/js/produse-cos.js>).
+**Teacher reference:** `resurse/js/produse.js`; `resurse/lectiile_urmatoare/js/produse.js`; `resurse/js/produse-cos.js`.
 
 **Prerequisites:** [080](#issue-080), [081](#issue-081).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. In an isolated practice copy compare window.onload assignment with addEventListener('load'), plus DOMContentLoaded used by the theme code. Study the active script's demonstration that replaces the page title using innerHTML, rather than publishing that replacement on our site.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2230,13 +2239,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Study exercise. **Stage:** Study-only source files.
 
-**Teacher reference:** [resurse/css/calendar.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/css/calendar.css>).
+**Teacher reference:** `resurse/css/calendar.css`.
 
 **Prerequisites:** [020](#issue-020), [024](#issue-024).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Use a practice fixture to understand the seven-column grid, nth-child(n+8), .zi/.eveniment class combinations and container width. The stylesheet is imported by general.css but no calendar markup or calendar behavior exists in the active pages.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2255,13 +2264,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Study exercise. **Stage:** Study-only source files.
 
-**Teacher reference:** [resurse/lectiile_urmatoare/css/general-v.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/css/general-v.css>); [resurse/lectiile_urmatoare/css/general1000-v.css](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/css/general1000-v.css>).
+**Teacher reference:** `resurse/lectiile_urmatoare/css/general-v.css`; `resurse/lectiile_urmatoare/css/general1000-v.css`.
 
 **Prerequisites:** [022](#issue-022), [028](#issue-028), [031](#issue-031), [032](#issue-032).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Compare the alternate grid maps, spacing variables, Roman row counter, circular back-to-top style and row-reversed iframe layout with active CSS. In a practice copy exercise the heading animation's delay, fill-mode, translateX and opacity.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2280,13 +2289,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Study exercise. **Stage:** Study-only source files.
 
-**Teacher reference:** [resurse/lectiile_urmatoare/json/ingrediente.json](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/json/ingrediente.json>); [resurse/lectiile_urmatoare/json/anunturi.json](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/resurse/lectiile_urmatoare/json/anunturi.json>).
+**Teacher reference:** `resurse/lectiile_urmatoare/json/ingrediente.json`; `resurse/lectiile_urmatoare/json/anunturi.json`.
 
 **Prerequisites:** [059](#issue-059), [064](#issue-064).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. Analyze the ingredient group's arrays and ingredient-name dictionary with quantity/unit/calories. In a practice copy map these structures to concept groups and per-concept properties without creating a new study calculator. Note that anunturi.json is empty.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
@@ -2305,13 +2314,13 @@ Each numbered section below is one issue. Copy its title and body into GitHub. T
 
 **Type:** Study exercise. **Stage:** Study-only source files.
 
-**Teacher reference:** [utilizatori.sql](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/utilizatori.sql>); [index.js](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/index.js>); [views/fragmente/header.ejs](<C:/Users/Axi/iCloudDrive/Family/FMI/Anul1Semestru1/TechniciWebFMI/exemplu_cofetarie_ultima_varianta/exemplu_cofetarie_19_oct/views/fragmente/header.ejs>).
+**Teacher reference:** `utilizatori.sql`; `index.js`; `views/fragmente/header.ejs`.
 
 **Prerequisites:** [064](#issue-064).
 
 **Steps**
 
-1. Read the referenced example and identify the elements, selectors, functions or data used by this task.
+1. Open and read the referenced example and identify the elements, selectors, functions or data used by this task.
 2. In a disposable study database inspect the roles enum, users table, serial IDs, required values, unique username, defaults and access-log foreign key with nullable user_id. Do not add login, registration, email confirmation or tracking routes: the archive has no such implementations.
 3. Check the acceptance criteria below and record the result in the PR or study notes.
 
